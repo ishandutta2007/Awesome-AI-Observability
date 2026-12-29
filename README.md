@@ -65,6 +65,7 @@ Discover top open-source projects for self-hosted LLM tracing, evals, and prompt
 | **[TruLens](https://github.com/truera/trulens)** | [<img src="https://img.shields.io/github/stars/truera/trulens?style=social&color=white" alt="TruLens Stars"/>](https://github.com/truera/trulens/stargazers) | MIT | Evaluation and tracking library for RAG systems and LLM applications using feedback functions and honesty metrics. |
 | **[PromptLayer](https://github.com/MagnivOrg/prompt-layer-library)** | [<img src="https://img.shields.io/github/stars/MagnivOrg/prompt-layer-library?style=social&color=white" alt="PromptLayer Stars"/>](https://github.com/MagnivOrg/prompt-layer-library/stargazers) | MIT | Early developer library for logging, managing, and tracking versioned OpenAI and LLM prompt requests. |
 | **[OpenClaw Monitor](https://github.com/flik2002/openclaw-monitor)** | [<img src="https://img.shields.io/github/stars/flik2002/openclaw-monitor?style=social&color=white" alt="OpenClaw Monitor Stars"/>] (https://github.com/flik2002/openclaw-monitor/stargazers) | MIT | Free self-hosted dashboard for OpenClaw AI agent observability: token usage, session tracking, 7-day trends, multi-model support. Vue 3 + ECharts. |
+| **[NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi)** | [![GitHub Stars](https://img.shields.io/github/stars/neomundi-io/n8n-nodes-neomundi?style=social)](https://github.com/neomundi-io/n8n-nodes-neomundi/stargazers) | MIT | Collect observed n8n workflow steps into a mission manifest and compare it with another run. |
 
 ---
 
